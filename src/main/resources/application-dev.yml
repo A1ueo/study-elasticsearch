@@ -1,0 +1,35 @@
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+#  port: 80
+
+spring:
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+  datasource:
+    driver-class-name: org.mariadb.jdbc.Driver
+    url: jdbc:mariadb://localhost:3306/test
+    username: mydb
+    password: mydb
+  jpa:
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+  elasticsearch:
+    uris: http://localhost:9200
+  data:
+    web:
+      pageable:
+        default-page-size: 5
+        one-indexed-parameters: true
+
+logging:
+  level:
+    org.elasticsearch.client: trace
+    org.mariadb.jdbc.Driver: trace

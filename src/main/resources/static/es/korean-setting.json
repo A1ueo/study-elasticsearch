@@ -1,0 +1,15 @@
+{
+  "analysis": {
+    "analyzer": {
+      "korean": {
+        "tokenizer": "nori_tokenizer",
+        "filter": [
+          "nori_part_of_speech",
+          "nori_readingform",
+          "lowercase",
+          "stemmer"
+        ]
+      }
+    }
+  }
+}
