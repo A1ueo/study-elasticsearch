@@ -33,3 +33,8 @@ logging:
   level:
     org.elasticsearch.client: trace
     org.mariadb.jdbc.Driver: trace
+
+jwt:
+  secret:
+    key: secretsecretsecretsecret
+  issuer: SJ
