@@ -35,6 +35,6 @@ logging:
     org.mariadb.jdbc.Driver: trace
 
 jwt:
-  secret:
-    key: secretsecretsecretsecret
-  issuer: SJ
+  secret: secretsecretsecretsecretsecretse
+  valid:
+    ms: 1_800_000
